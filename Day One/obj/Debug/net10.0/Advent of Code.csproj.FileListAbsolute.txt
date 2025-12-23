@@ -1,0 +1,14 @@
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.AssemblyInfoInputs.cache
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.AssemblyInfo.cs
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.csproj.CoreCompileInputs.cache
+C:\Users\Scrippe\Desktop\Development\Advent of Code\bin\Debug\net10.0\Advent of Code.exe
+C:\Users\Scrippe\Desktop\Development\Advent of Code\bin\Debug\net10.0\Advent of Code.deps.json
+C:\Users\Scrippe\Desktop\Development\Advent of Code\bin\Debug\net10.0\Advent of Code.runtimeconfig.json
+C:\Users\Scrippe\Desktop\Development\Advent of Code\bin\Debug\net10.0\Advent of Code.dll
+C:\Users\Scrippe\Desktop\Development\Advent of Code\bin\Debug\net10.0\Advent of Code.pdb
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.dll
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\refint\Advent of Code.dll
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.pdb
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\Advent of Code.genruntimeconfig.cache
+C:\Users\Scrippe\Desktop\Development\Advent of Code\obj\Debug\net10.0\ref\Advent of Code.dll
